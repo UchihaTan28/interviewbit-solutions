@@ -28,3 +28,6 @@ public class Solution {
         return 0;
     }
 }
+
+// O(N) tc
+// O(h) sc
